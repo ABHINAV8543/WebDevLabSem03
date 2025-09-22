@@ -1,0 +1,234 @@
+iframe
+{
+    border: none;
+    margin: 0;
+    padding: 0;
+    display: inline;
+}
+.catg
+{
+    background-color: transparent;
+    width: 100%;
+}
+h1
+{
+    color: rgb(255, 200, 0);
+    font-size: 58px;
+    text-align: center;
+}
+h2
+{
+    font-size: 40px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color: chocolate;
+}
+div.dhdr
+{
+    display: inline-block;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+    text-align: center;
+    font-size: 24px;
+    align-self: center;
+    width: 19.78%;
+    background-color: rgb(255, 135, 22);
+    color: chartreuse;
+}
+.bhdr
+{
+    background-color: chocolate;
+    width: 100%;
+    height: 100%;
+    font-size: 32px;
+    color: rgb(104, 14, 14);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border: 0;
+    margin: 0;
+    padding: 0;
+    cursor: pointer;
+
+}
+.bcatg
+{
+    background-color: transparent;
+    backdrop-filter: blur(3px);
+    color: white;
+    width: 100%;
+    height: 100px;
+    font-size: 24px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border: 0;
+    margin: 2px;
+    padding: 0;
+    cursor: pointer;
+    border: 2px solid white;
+}
+.bhdr:hover, .bcatg:hover
+{
+    background-color: aqua;
+    color: black;
+}
+.home
+{
+    font-size: 20px;
+    font-family: cursive;
+    text-align: justify;
+    color: yellow;
+}
+
+/* login */
+.box{
+    font-family: "Calibri";
+    align-self: center;
+    border: 4px double;
+    border-color: white;
+    border-radius: 20px;
+    color: white;
+    backdrop-filter: blur(2px);
+    background-color: rgba(0, 0, 0, 0.5);
+    width: 30%;
+    font-weight: bold;
+    font-size: 18px;
+    margin-top: 50px;
+    }
+.inp{
+    width: 90%;
+    height: 22px;
+    font-family: Bahnschrift;
+    background-color: transparent;
+    color: rgb(255, 225, 0);
+    }
+.lgbtn{
+    height: 33px;
+    background-color: #0084ff;
+    border-radius: 10px;
+    border: 2px double #cccccc;
+    color: #ffffff;
+    text-align: center;
+    font-size: 20px;
+    padding: 2px;
+    width: 100px;
+    transition: all 0.5s;
+    cursor: pointer;
+    margin: 5px;
+    }
+.lgbtn:hover{
+    background-color: #0ead1b;
+    color: black;
+    }
+.box select{
+    background-color: transparent;
+    font-size: 15px;
+    font-weight: bold;
+    color: rgb(255, 225, 0);
+    height: 22px;
+    }
+
+/* catalogue */
+h3{
+    font-size: 40px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color: chocolate;
+    background-color: rgb(104, 14, 14);
+    }
+.catlog, .catcvr, .catcrt, .catdtl, .catpri, .catcrt{
+    border: 1px solid white;
+    border-collapse: collapse;
+    }
+.catlog{
+    width: 100%;
+    text-align: center;
+    }
+.catcvr{
+    width: 13%;
+    }
+.catdtl{
+    width: 42%;
+    font-size: 18px;
+    }
+.catpri{
+    width: 15%;
+    font-size: 20px;
+    }
+.catcrt{
+    width: 30%;
+    }
+.catimg{
+    height: 200px;
+    width: 150px;
+    margin: 0;
+    }
+.catbtn{
+    font-size: 20px;
+    background-color: #0084ff;
+    height: 50px;
+    width: 200px;
+    border-radius: 20px;
+    border: 3px solid black;
+    transition: all 0.5s;
+    cursor: pointer;
+    }
+.crtimg{
+    height: 25px;
+    width: 25px;
+    border-radius: 50%;
+    margin-right: 10px;
+    }
+.catbtn:hover{
+    background-color: #0ead1b;
+    color: white;
+    border: 2px solid white;
+    }
+.loading{
+    height: 100px;
+    width: 100px;
+    }
+
+/* cart */
+.crt{
+    width: 100%;
+    font-size: 18px;
+    }
+.crthdg{
+    background-color: black;
+    color: white;
+    font-size: 20px;
+    }
+.crt, .crtdtln, .crtdtl, .crtsn{
+    border: 2px solid black;
+    border-collapse: collapse;
+    text-align: center;
+    }
+.crtsn{
+    width: 4%;
+    }
+.crtdtln{
+    width: 42%;
+    }
+.crtdtl{
+    width: 13%;
+    }
+.chkout{
+    float: right;
+    margin-top: 20px;
+    color: black;
+    background-color: #0084ff;
+    font-size: 24px;
+    padding: 10px 30px;
+    border: 3px solid black;
+    border-radius: 15px;
+    transition: all 0.5s;
+    }
+.chkout:hover{
+    background-color: #0ead1b;
+    color: white;
+    border: 3px solid #0a4d00;
+    ;
+    }
+#ckout{
+    height: 25px;
+    width: 25px;
+    border-radius: 50%;
+    margin-left: 10px;
+    }
